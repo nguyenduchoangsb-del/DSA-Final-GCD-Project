@@ -1,0 +1,5 @@
+dataset,bit_width,pairs,mismatches,euclid_avg_mod,euclid_max_mod,euclid_avg_cmp,euclid_avg_total,binary_avg_rshift,binary_max_rshift,binary_avg_lshift,binary_avg_sub,binary_max_sub,binary_avg_cmp,binary_avg_bitand,binary_avg_swap,binary_avg_total,binary_max_total,ratio_rshift_sub_per_mod,ratio_binary_total_per_mod,euclid_avg_ns,binary_avg_ns,time_ratio_euclid_over_binary
+Random_32bit,32,10000,0,18.7668,31,19.7668,38.5336,43.1214,57,0.2428,22.1014,29,114.7607,67.5579,11.4809,259.2651,296,3.4754,13.8151,57.9465,172.3230,0.3363
+Fibonacci_32bit,32,45,0,23.0000,45,24.0000,47.0000,22.9778,44,0.0000,12.6000,26,66.1111,37.9111,6.2222,145.8222,283,1.5469,6.3401,43.1933,18.4707,2.3385
+Random_64bit,64,10000,0,37.4204,54,38.4204,75.8408,88.2606,109,0.2430,44.6399,55,227.5265,135.2467,23.7012,519.6179,579,3.5516,13.8860,168.8075,342.4225,0.4930
+Fibonacci_64bit,64,91,0,46.0000,91,47.0000,93.0000,45.9670,89,0.0000,22.9780,45,120.2418,71.2857,12.1648,272.6374,516,1.4988,5.9269,155.9442,35.6725,4.3715
